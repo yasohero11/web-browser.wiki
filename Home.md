@@ -1,11 +1,11 @@
 # Web browser description
 ## this project all about simple web browser made with:
-*  JavaFX
-*  FXML
-*  CSS 
+*  JavaFX.
+*  FXML.
+*  CSS.
 
 ## its contents:
-*  bookmark
-*  shortcut buttons
+*  bookmark.
+*  shortcut buttons.
 *  history.
-*  Settings
+*  Settings.
