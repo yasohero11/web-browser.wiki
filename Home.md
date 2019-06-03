@@ -8,3 +8,4 @@
 *  bookmark
 *  shortcut buttons
 *  history.
+*  Settings
